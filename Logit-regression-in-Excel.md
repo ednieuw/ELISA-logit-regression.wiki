@@ -1,7 +1,6 @@
-# Logit regression in Excel
 Welcome to the ELISA-logit-regression wiki!
 
-Logit regression in Excel is especially designed for ELISA-tests and RIA's.
+Logit regression in Microsoft Excel is especially designed for ELISA-tests and RIA's.
 
 The logit regression is suitable for calculating a sigmoidal (S-shaped) curve, up to an almost straight line, through data pairs.
 
